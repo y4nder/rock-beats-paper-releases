@@ -22,7 +22,9 @@ To get updates without checking here, add `https://github.com/y4nder/rock-beats-
 
 ## Tell us how it went
 
-The game records your runs on your phone and sends nothing anywhere. To share them:
+From version 0.22.0, the game sends your runs, any feedback you give and basic information about your device to the developer's server. It tells you this before anything is sent. You can switch it off there, or any time in **Settings** with **Send my runs**.
+
+Your runs are also kept on your phone. To share them yourself:
 
 1. In the game, open **Settings**, then **Export runs**.
 2. Tap **Save file**, and send that file to whoever invited you. **Copy notes** gives you a short text instead.
